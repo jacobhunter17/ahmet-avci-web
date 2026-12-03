@@ -186,7 +186,7 @@ VIDEO = f"""<div class="video reveal">
 
 STATS = """  <div class="wrap stats reveal">
     <div><strong>2</strong><span>doktora</span></div>
-    <div><strong>6</strong><span>kitap</span></div>
+    <div><strong>8</strong><span>kitap</span></div>
     <div><strong>30+</strong><span>hakemli makale</span></div>
     <div><strong>850+</strong><span>akademik atıf</span></div>
     <div><strong>3</strong><span>kurucusu olduğu üniversite merkezi</span></div>
@@ -204,14 +204,16 @@ PUBS = [
 ]
 
 TIMELINE = [
+    ("2026", "Profesör, Eğitim Yönetimi"),
+    ("2025", "İkinci doktora, İşletme Yönetimi: Dijital Liderlik ve Proaktif İş Davranışı, Bireysel Özümseme Kapasitesi ve Katılımcı İnsan Kaynaklarının Rolü"),
     ("2024–", "Öğretim Üyesi, İstanbul Sabahattin Zaim Üniversitesi. İZÜSEM ve ÖGEM yönetim kurulu üyesi"),
     ("2022", "Genel Müdür Yardımcısı, Türkiye Katılım Sigorta (kuruluş ekibi): İnsan Kaynakları, Finans, Bilgi Teknolojileri, Kurumsal İletişim ve Tedarik"),
-    ("2020–2023", "Türkiye Sigorta: Eğitim, Gelişim ve Akademi Direktörü, ardından CEO Ofis Direktörü"),
-    ("", "İkinci doktora: Dijital Liderlik ve Proaktif İş Davranışı, Bireysel Özümseme Kapasitesi ve Katılımcı İnsan Kaynaklarının Rolü"),
+    ("2020–2023", "Varlık Fonu kurumlarında üst düzey yönetici. Türkiye Sigorta: Eğitim, Gelişim ve Akademi Direktörü, ardından CEO Ofis Direktörü"),
+    ("2019", "Doçent, Eğitim Yönetimi"),
     ("2018", "Kurucu Müdür ve Yönetim Kurulu Başkanı, Sosyal İş Birlikleri Bölgesi Uygulama ve Araştırma Merkezi (SOSYOPARK)"),
     ("2014–2016", "Kurucu Müdür, Kariyer, Girişimcilik ve Mesleki Test Merkezi (FSMKAM)"),
     ("2010–2018", "Kurucu Müdür ve Yönetim Kurulu Başkanı, Sürekli Eğitim Uygulama ve Araştırma Merkezi (FSMSEM)"),
-    ("2010", "Eğitim Bilimleri Bölümü öğretim üyesi, Fatih Sultan Mehmet Vakıf Üniversitesi"),
+    ("2010", "Yrd. Doç. Dr., Eğitim Bilimleri Bölümü, Fatih Sultan Mehmet Vakıf Üniversitesi"),
     ("2002–2010", "Lisans (2002), yüksek lisans (2005) ve doktora (2010), Marmara Üniversitesi"),
 ]
 
@@ -340,11 +342,12 @@ def build():
       </div>
     </div>
     <div class="reveal prose">
-      <p>İstanbul'da doğan Prof. Dr. Ahmet Avcı; 2002'de lisans, 2005'te yüksek lisans ve 2010'da doktora eğitimini Marmara Üniversitesi'nde tamamladı. 2010 yılında Fatih Sultan Mehmet Vakıf Üniversitesi Eğitim Bilimleri Bölümü'nde akademik kariyerine başladı. Aynı yıl Sürekli Eğitim Uygulama ve Araştırma Merkezi'nin (FSMSEM) kurucu müdürlüğünü üstlendi ve merkezi 2010–2018 yılları arasında yönetti. 2014'te Kariyer, Girişimcilik ve Mesleki Test Merkezi'ni (FSMKAM), 2018'de ise tasarımında ve geliştirilmesinde aktif rol aldığı SOSYOPARK'ı kurucu müdür olarak hayata geçirdi.</p>
-      <p>2020–2023 yılları arasında Varlık Fonu bünyesindeki kurumlarda üst düzey yöneticilik yaptı. Türkiye Sigorta'da önce Eğitim, Gelişim ve Akademi Direktörlüğünü, ardından CEO Ofis Direktörlüğünü yürüttü. 2022'de Türkiye Katılım Sigorta'nın kuruluşunda aktif rol aldı; İnsan Kaynakları, Finans, Bilgi Teknolojileri, Kurumsal İletişim ve Tedarik birimlerini Genel Müdür Yardımcısı olarak yönetti.</p>
-      <p>Ulusal ve uluslararası birçok araştırma ve projede proje başkanı, yürütücü, tasarımcı ve koordinatör olarak görev aldı. Araştırma, eğitim ve danışmanlık şirketlerinde eğitim koordinatörü, proje direktörü ve genel müdür olarak çalıştı; birçok firmaya yönetim danışmanlığı verdi. Pek çok radyo ve televizyon programına konuk oldu; eğitim, kültür ve yönetim konularını ele aldığı “Artılar ve Eksiler” programını hazırlayıp sundu.</p>
-      <p>“Dijital Liderlik ve Proaktif İş Davranışı, Bireysel Özümseme Kapasitesi ve Katılımcı İnsan Kaynaklarının Rolü” başlıklı ikinci doktorasıyla, kurumların teknoloji, insan kaynakları ve kurumsal başarı bağlamında yararlanabileceği bir rehber ortaya koydu. Sekiz kitabı ve ulusal ve uluslararası hakemli dergilerde 30'un üzerinde makalesi bulunuyor.</p>
-      <p>2024'ten bu yana İstanbul Sabahattin Zaim Üniversitesi'nde öğretim üyesi olarak görev yapıyor; Sürekli Eğitim Uygulama ve Araştırma Merkezi (İZÜSEM) ile Öğretim ve Öğrenmeyi Geliştirme Uygulama ve Araştırma Merkezi'nin (ÖGEM) yönetim kurullarında yer alıyor. Birçok sivil toplum kuruluşunda çalışıyor ve sosyal sorumluluk projelerine destek veriyor.</p>
+      <p>İstanbul'da doğan Prof. Dr. Ahmet Avcı; 2002'de lisans, 2005'te yüksek lisans ve 2010'da doktora eğitimini Marmara Üniversitesi'nde tamamladı. 2010 yılında Fatih Sultan Mehmet Vakıf Üniversitesi Eğitim Bilimleri Bölümü'nde Yrd. Doç. Dr. olarak akademik kariyerine başladı. Aynı yıl Sürekli Eğitim Uygulama ve Araştırma Merkezi'nin (FSMSEM) kurucu müdürlüğünü ve yönetim kurulu başkanlığını üstlendi; merkezi 2010–2018 yılları arasında müdür ve yönetim kurulu başkanı olarak yönetti. 2014'te Kariyer, Girişimcilik ve Mesleki Test Merkezi'ni (FSMKAM) kurucu müdür olarak hayata geçirdi ve 2014–2016 yılları arasında yönetti. 2018'de tasarımında ve geliştirilmesinde aktif rol aldığı Sosyal İş Birlikleri Bölgesi Uygulama ve Araştırma Merkezi'nin (SOSYOPARK) kurucu müdürlüğünü ve yönetim kurulu başkanlığını yürüttü. 2019'da Eğitim Yönetimi alanında doçent, 2026'da ise Eğitim Yönetimi alanında profesör oldu.</p>
+      <p>Son dönemdeki gelişmeler ve özellikle pandemi döneminin ihtiyaçları doğrultusunda “Dijital Liderlik ve Proaktif İş Davranışı, Bireysel Özümseme Kapasitesi ve Katılımcı İnsan Kaynaklarının Rolü” başlıklı ikinci doktorasını 2025'te İşletme Yönetimi alanında tamamladı. Bu çalışmayla işletmelerin yönetiminde teknoloji kullanımı, insan kaynakları ve kurumsal başarı bağlamında kurumların yararlanabileceği bir rehber ortaya koydu.</p>
+      <p>2020–2023 yılları arasında Varlık Fonu bünyesindeki kurumlarda üst düzey yöneticilik yaptı ve bu dönemde birçok projeyi tasarlayıp planladı ve yürüttü. Türkiye Sigorta'da önce Eğitim, Gelişim ve Akademi Direktörlüğünü, ardından CEO Ofis Direktörlüğünü yürüttü. 2022'de Varlık Fonu bünyesindeki Türkiye Katılım Sigorta'nın kuruluşunda aktif rol aldı; İnsan Kaynakları, Finans, Bilgi Teknolojileri, Kurumsal İletişim ve Tedarik birimlerini Genel Müdür Yardımcısı olarak yönetti.</p>
+      <p>Bu ve önceki görevleri süresince ulusal ve uluslararası birçok araştırma ve projeye proje başkanı, yürütücü, tasarımcı ve koordinatör olarak liderlik etti. Kamu ve özel sektörde üst düzey yöneticilik yaptı; araştırma, eğitim ve danışmanlık şirketlerinde eğitim koordinatörü, proje direktörü ve genel müdür olarak çalıştı, ulusal ve uluslararası birçok firmaya yönetim danışmanlığı verdi. Çok sayıda radyo ve televizyon programına konuk oldu; özel bir televizyon kanalında eğitim, yönetim ve kültür konularını ele aldığı “Artılar ve Eksiler” programını hazırlayıp sundu.</p>
+      <p>Yönetim ve organizasyon, eğitim yönetimi ve liderlik, örgütsel davranış, iletişim ve insan ilişkileri, aile içi iletişim ve anne-baba tutumları, gençlik dönemi sorunları ve çözüm önerileri gibi konularda çalışan Avcı'nın sekiz kitabı bulunuyor. Ulusal ve uluslararası hakemli dergilerde 30'un üzerinde bilimsel makale, çeşitli dergi ve gazetelerde ise çok sayıda yazı ve makale yayımladı. Eğitim, yönetim, gelişim, aile ve gençlik konularında aktif olarak seminerler veriyor.</p>
+      <p>2024'ten bu yana İstanbul Sabahattin Zaim Üniversitesi'nde öğretim üyesi olarak görev yapıyor; Sürekli Eğitim Uygulama ve Araştırma Merkezi (İZÜSEM) ile Öğretim ve Öğrenmeyi Geliştirme Uygulama ve Araştırma Merkezi'nin (ÖGEM) yönetim kurullarında yer alıyor. Birçok sivil toplum kuruluşunda aktif olarak çalışıyor ve sosyal sorumluluk projelerine destek veriyor.</p>
     </div>
   </div>
 </section>
@@ -440,7 +443,7 @@ def build():
       <h2>Sahneden</h2>
       <ul class="plain">
         <li><strong>Başarılı ve Mutlu Öğrenciler Yetiştirmek</strong><br>İzmir İl Milli Eğitim Müdürlüğü Mesleki Gelişim Akademisi, Mart 2018. <a href="https://izmir.meb.gov.tr/www/basarili-ve-mutlu-ogrenciler-yetistirmek-icin-ogretmenler-ve-idareciler-bir-arada/icerik/1345" target="_blank" rel="noopener">Haberi oku →</a></li>
-        <li><strong>Artılar ve Eksiler</strong><br>Eğitim, kültür ve yönetim konularını ele aldığı, hazırlayıp sunduğu televizyon programı.</li>
+        <li><strong>Artılar ve Eksiler</strong><br>Özel bir televizyon kanalında eğitim, yönetim ve kültür konularını ele aldığı, hazırlayıp sunduğu program.</li>
       </ul>
     </div>
     {VIDEO}
